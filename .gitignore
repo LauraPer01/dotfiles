@@ -1,3 +1,4 @@
 config/zsh/ohmyzsh/
 config/zsh/powerlevel10k/
 nvim/lazy/
+noctalia/plugins/sources/
