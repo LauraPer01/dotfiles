@@ -1,0 +1,13 @@
+[plugin_store]
+recommendation_secret = "fpntqWMEolkiN8KVr2UldnEYsZ9wX40LbKoQFmsra7U"
+recommended_plugin_keys = [ "community:dotnetrob/cat" ]
+
+[security_migrations]
+calendar_credentials_v1 = true
+
+[theme_templates]
+applied_builtin_ids = "gtk3 gtk4 kitty"
+applied_community_ids = "pywalfox pywalfox-beta4 vscode yazi"
+
+[wallpaper_panel]
+flatten = false
