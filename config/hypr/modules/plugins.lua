@@ -1,0 +1,21 @@
+
+--  .config/hypr/hyprland.lua
+-- hl.config({
+--     plugin = {
+--         scrolloverview = {
+--             gesture_distance = 300, -- how far is the "max" for the gesture
+--             scale = 0.6, -- preferred overview scale
+--             workspace_gap = 80,
+--             layout = "vertical", -- vertical, horizontal, or auto (per-monitor orientation)
+--             wallpaper = 0, -- 0: global only, 1: per-workspace only, 2: both
+--             wallpaper_layer = "background", -- auto, background, or bottom
+--             blur = false, -- blur only the main overview wallpaper
+--             cross_monitor_drag = true,
+
+--             shadow = {
+--                 enabled = false,
+--                 range = 1,
+--             },
+--         },
+--     },
+-- })
